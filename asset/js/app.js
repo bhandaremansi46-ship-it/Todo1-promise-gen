@@ -214,9 +214,9 @@ function onremove(id){
  makeapicall('DELETE',remove_url)
     .then(res=>{
         
-        let tr= document.getElementById(remove_id)
-        todoArr = todoArr.filter(todo => todo.id !== remove_id);
-       createtodo(todoArr)
+      
+    todoArr = todoArr.filter(todo => todo.id !== remove_id);
+createtodo(todoArr);
 
         snackbar('The Todo list is deleted successfully','success')
     })
